@@ -1,4 +1,4 @@
-%define gitdate 20180721
+%define gitdate 20190215
 
 Summary:   Cached AppStream metadata
 Name:      appstream-data
@@ -55,6 +55,10 @@ DESTDIR=%{buildroot} appstream-util install \
 %dir %{_datadir}/app-info/xmls
 
 %changelog
+* Fri Feb 15 2019 Richard Hughes <richard@hughsie.com> 8-20190215
+- Regenerate the RHEL metadata using rhel-8.0.0-appstream
+- Resolves: #1673011
+
 * Fri Jul 20 2018 Richard Hughes <richard@hughsie.com> 8-20180721
 - Regenerate the RHEL metadata using rhel-8.0-appstream
 

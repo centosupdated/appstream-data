@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<components version="0.6" origin="rhel-7">
+  <component type="inputmethod">
+    <id>chewing.xml</id>
+    <pkgname>ibus-chewing</pkgname>
+    <name>Chewing</name>
+    <summary>Chinese chewing input method</summary>
+    <description><p>The Chewing input method is designed for entering Traditional Chinese text. Chewing helps you inputting Traditional Chinese by its pronunciation, in the form of either Bopomofo/Zhuyin or Hanyu pinyin, as well as Chinese punctuation marks and normal and full shape number and English alphabets.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>GPL-2.0+</project_license>
+    <url type="homepage">http://code.google.com/p/ibus/</url>
+    <releases>
+      <release version="1.4.14" timestamp="1418644800"/>
+      <release version="1.4.13" timestamp="1418644800"/>
+      <release version="1.4.12" timestamp="1418299200"/>
+    </releases>
+    <languages>
+      <lang percentage="95">de</lang>
+      <lang percentage="92">de_DE</lang>
+      <lang percentage="100">es</lang>
+      <lang percentage="92">es_ES</lang>
+      <lang percentage="92">fr</lang>
+      <lang percentage="92">fr_FR</lang>
+      <lang percentage="91">it</lang>
+      <lang percentage="92">it_IT</lang>
+      <lang percentage="92">ja</lang>
+      <lang percentage="92">ja_JP</lang>
+      <lang percentage="100">ko</lang>
+      <lang percentage="96">ko_KR</lang>
+      <lang percentage="92">pt_BR</lang>
+      <lang percentage="92">uk</lang>
+      <lang percentage="96">uk_UA</lang>
+      <lang percentage="92">zh_CN</lang>
+      <lang percentage="100">zh_TW</lang>
+    </languages>
+    <metadata>
+      <value key="X-IBus-Symbol">酷</value>
+    </metadata>
+  </component>
+  <component type="inputmethod">
+    <id>hangul.xml</id>
+    <pkgname>ibus-hangul</pkgname>
+    <name>Hangul</name>
+    <summary>Korean Input Method</summary>
+    <description><p>The Hangul input method is designed for entering Korean text.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>GPL-2.0+</project_license>
+    <url type="homepage">http://code.google.com/p/ibus/</url>
+    <project_group>GNOME</project_group>
+    <compulsory_for_desktop>GNOME</compulsory_for_desktop>
+    <releases>
+      <release version="1.5.0" timestamp="1417003200"/>
+      <release version="1.4.2" timestamp="1359460800"/>
+      <release version="1.4.1" timestamp="1334664000"/>
+    </releases>
+    <languages>
+      <lang percentage="100">ko</lang>
+    </languages>
+    <metadata>
+      <value key="X-IBus-Symbol">한</value>
+    </metadata>
+  </component>
+  <component type="inputmethod">
+    <id>kkc.xml</id>
+    <pkgname>ibus-kkc</pkgname>
+    <name>Kana Kanji</name>
+    <summary>Kana Kanji Input Method</summary>
+    <description><p>The Kana Kanji input method is designed for entering Japanese text. It uses the Kana Kanji conversion library as backend, whose algorithm is based on 3-gram statistical language model generated from Wikipedia data.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>GPL-2.0+</project_license>
+    <url type="homepage">https://bitbucket.org/libkkc</url>
+    <project_group>GNOME</project_group>
+    <compulsory_for_desktop>GNOME</compulsory_for_desktop>
+    <releases>
+      <release version="1.5.22" timestamp="1418990400"/>
+      <release version="1.5.21" timestamp="1404734400"/>
+      <release version="1.5.20" timestamp="1396353600"/>
+    </releases>
+    <languages>
+      <lang percentage="100">ja</lang>
+    </languages>
+    <metadata>
+      <value key="X-IBus-Symbol">あ</value>
+      <value key="X-Kudo-GTK3"/>
+    </metadata>
+  </component>
+  <component type="inputmethod">
+    <id>libpinyin.xml</id>
+    <pkgname>ibus-libpinyin</pkgname>
+    <name>Intelligent Pinyin</name>
+    <summary>Intelligent Pinyin input method</summary>
+    <description><p>The Pinyin input method is designed for entering Chinese text by using Pinyin or Zhuyin.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>GPL-2.0+</project_license>
+    <url type="homepage">https://github.com/libpinyin/ibus-libpinyin</url>
+    <project_group>GNOME</project_group>
+    <compulsory_for_desktop>GNOME</compulsory_for_desktop>
+    <releases>
+      <release version="1.7.1" timestamp="1427284800"/>
+      <release version="1.7.0" timestamp="1425470400"/>
+      <release version="1.6.99.20150203" timestamp="1422964800"/>
+    </releases>
+    <languages>
+      <lang percentage="51">fr</lang>
+      <lang percentage="100">zh_CN</lang>
+      <lang percentage="51">zh_HK</lang>
+      <lang percentage="51">zh_TW</lang>
+    </languages>
+    <metadata>
+      <value key="X-IBus-Symbol">拼</value>
+    </metadata>
+  </component>
+  <component type="inputmethod">
+    <id>m17n.xml</id>
+    <pkgname>ibus-m17n</pkgname>
+    <name>M17N Component</name>
+    <summary>M17N Component</summary>
+    <description><p>The multilingualization input method allows entering many languages using the tables from the m17n library.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>GPL-2.0+</project_license>
+    <url type="homepage">http://code.google.com/p/ibus/</url>
+    <project_group>GNOME</project_group>
+    <compulsory_for_desktop>GNOME</compulsory_for_desktop>
+    <releases>
+      <release version="1.3.4" timestamp="1336737600"/>
+      <release version="1.3.3" timestamp="1314878400"/>
+      <release version="1.3.2" timestamp="1299499200"/>
+    </releases>
+    <languages>
+      <lang percentage="100">as</lang>
+      <lang percentage="100">bn_IN</lang>
+      <lang percentage="100">de</lang>
+      <lang percentage="100">es</lang>
+      <lang percentage="100">fr</lang>
+      <lang percentage="100">gu</lang>
+      <lang percentage="100">hi</lang>
+      <lang percentage="100">it</lang>
+      <lang percentage="100">ja</lang>
+      <lang percentage="100">kn</lang>
+      <lang percentage="100">ko</lang>
+      <lang percentage="100">ml</lang>
+      <lang percentage="100">mr</lang>
+      <lang percentage="100">or</lang>
+      <lang percentage="100">pa</lang>
+      <lang percentage="100">pt_BR</lang>
+      <lang percentage="100">ru</lang>
+      <lang percentage="100">ta</lang>
+      <lang percentage="100">te</lang>
+      <lang percentage="100">zh_CN</lang>
+      <lang percentage="100">zh_TW</lang>
+    </languages>
+  </component>
+  <component type="inputmethod">
+    <id>sayura.xml</id>
+    <pkgname>ibus-sayura</pkgname>
+    <name>Sayura</name>
+    <summary>Sayura Input Method</summary>
+    <description><p>The Sayura input method is designed for entering Sinhala text.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>GPL-2.0+</project_license>
+    <url type="homepage">https://fedorahosted.org/ibus-sayura</url>
+    <releases>
+      <release version="1.3.2" timestamp="1364385600"/>
+      <release version="1.3.1" timestamp="1298548800"/>
+      <release version="1.3.0.20100716" timestamp="1279281600"/>
+    </releases>
+    <languages>
+      <lang percentage="100">si</lang>
+      <lang percentage="100">zh_CN</lang>
+    </languages>
+    <metadata>
+      <value key="X-IBus-Symbol">සි</value>
+    </metadata>
+  </component>
+  <component type="inputmethod">
+    <id>stroke5.db</id>
+    <pkgname>ibus-table-chinese-stroke5</pkgname>
+    <name>Stroke5</name>
+    <summary>A IME under IBus Table</summary>
+    <description><p>Stroke 5 is a very simple stroke-based Chinese input method. It was designed specifically for people with limited hand mobility or computer literacy, like the elderly or disabled.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>GPL-3.0+</project_license>
+    <url type="homepage">http://code.google.com/p/ibus/</url>
+    <releases>
+      <release version="1.8.2" timestamp="1402401600"/>
+      <release version="1.8.1" timestamp="1402228800"/>
+      <release version="1.8.0" timestamp="1402142400"/>
+    </releases>
+    <languages>
+      <lang percentage="100">zh_CN</lang>
+      <lang percentage="100">zh_HK</lang>
+      <lang percentage="100">zh_SG</lang>
+      <lang percentage="100">zh_TW</lang>
+    </languages>
+  </component>
+  <component type="inputmethod">
+    <id>typing-booster.xml</id>
+    <pkgname>ibus-typing-booster</pkgname>
+    <name>Table Component</name>
+    <summary>Table Component</summary>
+    <description><p>Ibus-Typing Booster is a predictive input method and predicts complete words based on partial input. One can then simply select the desired word from a list of suggestions and improve one's typing speed and spelling.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>GPL-3.0+</project_license>
+    <url type="homepage">http://git.fedorahosted.org/git/?p=ibus-typing-booster.git</url>
+    <releases>
+      <release version="1.2.11" timestamp="1411560000"/>
+      <release version="1.2.10" timestamp="1393502400"/>
+      <release version="1.2.9" timestamp="1389960000"/>
+    </releases>
+    <languages>
+      <lang percentage="100">de</lang>
+    </languages>
+  </component>
+  <component type="inputmethod">
+    <id>wubi-haifeng86.db</id>
+    <pkgname>ibus-table-chinese-wubi-haifeng</pkgname>
+    <name>WuBiHaifeng86</name>
+    <summary>A IME under IBus Table</summary>
+    <description><p>The HaiFeng Wubi 86 input method is designed for entering Simplified Chinese text.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>BSD-3-Clause</project_license>
+    <url type="homepage">http://code.google.com/p/ibus/</url>
+    <releases>
+      <release version="1.8.2" timestamp="1402401600"/>
+      <release version="1.8.1" timestamp="1402228800"/>
+      <release version="1.8.0" timestamp="1402142400"/>
+    </releases>
+    <languages>
+      <lang percentage="100">zh_CN</lang>
+      <lang percentage="100">zh_HK</lang>
+      <lang percentage="100">zh_SG</lang>
+      <lang percentage="100">zh_TW</lang>
+    </languages>
+  </component>
+  <component type="inputmethod">
+    <id>wubi-jidian86.db</id>
+    <pkgname>ibus-table-chinese-wubi-jidian</pkgname>
+    <name>WuBi-Jidian-86-JiShuag-6.0</name>
+    <summary>A IME under IBus Table</summary>
+    <description><p>The Jidian Wubi 86 input method is designed for entering Simplified Chinese text.</p><p>Input methods are typing systems allowing users to input complex languages. They are necessary because these contain too many characters to simply be laid out on a traditional keyboard.</p></description>
+    <icon type="stock">system-run-symbolic</icon>
+    <categories>
+      <category>Addons</category>
+      <category>InputSources</category>
+    </categories>
+    <project_license>Freely redistributable without restriction</project_license>
+    <url type="homepage">http://code.google.com/p/ibus/</url>
+    <releases>
+      <release version="1.8.2" timestamp="1402401600"/>
+      <release version="1.8.1" timestamp="1402228800"/>
+      <release version="1.8.0" timestamp="1402142400"/>
+    </releases>
+    <languages>
+      <lang percentage="100">zh_CN</lang>
+      <lang percentage="100">zh_HK</lang>
+      <lang percentage="100">zh_SG</lang>
+      <lang percentage="100">zh_TW</lang>
+    </languages>
+  </component>
+</components>

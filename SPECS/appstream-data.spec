@@ -1,4 +1,4 @@
-%define gitdate 20191129
+%define gitdate 20200630
 
 Summary:   Cached AppStream metadata
 Name:      appstream-data
@@ -16,6 +16,7 @@ Source6:   https://raw.githubusercontent.com/hughsie/fedora-appstream/master/app
 Source7:   https://raw.githubusercontent.com/hughsie/fedora-appstream/master/appstream-extra/fedora-popular.xml
 
 # This is built using:
+# dnf install fuse-sshfs -y
 # sshfs user@host:/mnt/mirror/RHEL mnt
 # dnf reposync --setopt=*.module_hotfixes=1 --repo rhel-8-baseos -p mnt/ &> rhel-8-baseos.log
 # dnf reposync --setopt=*.module_hotfixes=1 --repo rhel-8-appstream -p mnt/ &> rhel-8-appstream.log
@@ -62,6 +63,10 @@ DESTDIR=%{buildroot} appstream-util install \
 %dir %{_datadir}/app-info/xmls
 
 %changelog
+* Tue Jun 30 2020 Richard Hughes <richard@hughsie.com> 8-20200630
+- Regenerate the RHEL metadata
+- Resolves: #1844488
+
 * Fri Nov 29 2019 Richard Hughes <richard@hughsie.com> 8-20191129
 - Regenerate the RHEL metadata to include the latest evince changes
 - Resolves: #1768461

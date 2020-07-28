@@ -1,4 +1,4 @@
-%define gitdate 20200630
+%define gitdate 20200724
 
 Summary:   Cached AppStream metadata
 Name:      appstream-data
@@ -14,6 +14,10 @@ Source4:   https://raw.githubusercontent.com/hughsie/fedora-appstream/master/app
 Source5:   https://raw.githubusercontent.com/hughsie/fedora-appstream/master/appstream-extra/other-repos.xml
 Source6:   https://raw.githubusercontent.com/hughsie/fedora-appstream/master/appstream-extra/fedora-categories.xml
 Source7:   https://raw.githubusercontent.com/hughsie/fedora-appstream/master/appstream-extra/fedora-popular.xml
+
+# extra applications not in RHEL
+Source9:   http://people.redhat.com/rhughes/metadata/epel-%{version}-%{gitdate}.xml.gz
+Source10:  http://people.redhat.com/rhughes/metadata/epel-%{version}-%{gitdate}-icons.tar.gz
 
 # This is built using:
 # dnf install fuse-sshfs -y
@@ -49,20 +53,28 @@ for the GNOME and KDE software centers.
 
 %install
 
-DESTDIR=%{buildroot} appstream-util install-origin rhel-8 %{SOURCE1} %{SOURCE2}
+DESTDIR=%{buildroot} appstream-util install-origin rhel-%{version} %{SOURCE1} %{SOURCE2}
+DESTDIR=%{buildroot} appstream-util install-origin epel-%{version} %{SOURCE9} %{SOURCE10}
 DESTDIR=%{buildroot} appstream-util install \
 	%{SOURCE3} %{SOURCE4} %{SOURCE5} %{SOURCE6} %{SOURCE7}
 
 %files
 %attr(0644,root,root) %{_datadir}/app-info/xmls/*
 %{_datadir}/app-info/icons/rhel-%{version}/*/*.png
+%{_datadir}/app-info/icons/epel-%{version}/*/*.png
 %dir %{_datadir}/app-info
 %dir %{_datadir}/app-info/icons
 %dir %{_datadir}/app-info/icons/rhel-%{version}/64x64
 %dir %{_datadir}/app-info/icons/rhel-%{version}/128x128
+%dir %{_datadir}/app-info/icons/epel-%{version}/64x64
+%dir %{_datadir}/app-info/icons/epel-%{version}/128x128
 %dir %{_datadir}/app-info/xmls
 
 %changelog
+* Fri Jul 24 2020 Richard Hughes <richard@hughsie.com> 8-20200724
+- Regenerate the RHEL metadata to include the EPEL apps too
+- Resolves: #1844488
+
 * Tue Jun 30 2020 Richard Hughes <richard@hughsie.com> 8-20200630
 - Regenerate the RHEL metadata
 - Resolves: #1844488

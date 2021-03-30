@@ -3,7 +3,7 @@
 
   <!-- Apps for the GNOME Software "Editor's Picks" list -->
   <component type="desktop">
-    <id>org.gnome.bijiben.desktop</id>
+    <id>org.gnome.Notes.desktop</id>
     <kudos>
       <kudo>GnomeSoftware::popular</kudo>
     </kudos>
@@ -15,19 +15,13 @@
     </kudos>
   </component>
   <component type="desktop">
-    <id>gnucash.desktop</id>
+    <id>org.gnucash.GnuCash</id>
     <kudos>
       <kudo>GnomeSoftware::popular</kudo>
     </kudos>
   </component>
   <component type="desktop">
-    <id>gtg.desktop</id>
-    <kudos>
-      <kudo>GnomeSoftware::popular</kudo>
-    </kudos>
-  </component>
-  <component type="desktop">
-    <id>inkscape.desktop</id>
+    <id>org.inkscape.Inkscape</id>
     <kudos>
       <kudo>GnomeSoftware::popular</kudo>
     </kudos>
@@ -81,7 +75,7 @@
     </kudos>
   </component>
   <component type="desktop">
-    <id>stellarium.desktop</id>
+    <id>org.stellarium.Stellarium</id>
     <kudos>
       <kudo>GnomeSoftware::popular</kudo>
     </kudos>

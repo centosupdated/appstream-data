@@ -1,5 +1,5 @@
-%define gitdate 20211101
-%global enable_epel 0
+%define gitdate 20220302
+%global enable_epel 1
 
 Summary:   Cached AppStream metadata
 Name:      appstream-data
@@ -62,6 +62,10 @@ DESTDIR=%{buildroot} appstream-util install \
 %dir %{_datadir}/app-info/xmls
 
 %changelog
+* Thu Mar 03 2022 Richard Hughes <richard@hughsie.com> 1:9-20220302
+- New metadata version
+- Resolves: rhbz#1994416
+
 * Mon Nov 01 2021 Richard Hughes <richard@hughsie.com> 1:9-20211101
 - New metadata version
 - Resolves: rhbz#2005266
